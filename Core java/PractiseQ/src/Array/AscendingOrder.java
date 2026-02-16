@@ -1,0 +1,33 @@
+package Array;
+
+import java.util.Arrays;
+import java.util.Scanner;
+
+public class AscendingOrder {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Scanner sc = new Scanner(System.in);
+		System.out.println("Enter Array Size");
+		int n = sc.nextInt();
+		int[] a= new int[n];
+		
+		for(int i=0; i < n ; i++) {
+			a[i]= sc.nextInt();
+		}
+		for(int i=0 ; i < n ; i++) {        //check element one by one
+			for(int j= i+1 ;j < n ; j++) {  //compare selected element with all other with i+1
+				if(a[i] > a[j]) {
+					int temp = a[i];
+					a[i] = a[j];
+					a[j] = temp;
+					
+				}
+			}
+		}
+		System.out.println("Ascending Order :");
+		System.out.println(Arrays.toString(a));
+
+	}
+
+}

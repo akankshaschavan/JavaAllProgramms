@@ -1,0 +1,32 @@
+Teacher
+-- id
+-- name
+-- username
+-- password
+-- email
+-- mob
+-- role
+----------------------
+
+Student 
+-- roll
+-- name
+-- div 
+-- year
+-- username
+-- password
+-- email
+-- marks
+-- role
+--------------------------
+
+HoD
+
+-- id
+-- name 
+-- exp
+-- username
+-- password
+-- email
+-- dept
+-- role
